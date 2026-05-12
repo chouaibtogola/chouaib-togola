@@ -76,10 +76,8 @@ motto       : "Secure the cloud. Hunt the threat. Leave no trace."
 ## 🌐 Connect With Me
 
 <p>
-  <a href="https://linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:YOUR@EMAIL.com"><img src="https://img.shields.io/badge/Email-Reach%20Out-00F5FF?style=for-the-badge&logo=gmail&logoColor=black"/></a>
-  <a href="https://tryhackme.com/p/YOUR-THM"><img src="https://img.shields.io/badge/TryHackMe-Profile-212C42?style=for-the-badge&logo=tryhackme&logoColor=white"/></a>
-  <a href="https://app.hackthebox.com/profile/YOUR-HTB"><img src="https://img.shields.io/badge/HackTheBox-Profile-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black"/></a>
+  <a href="https://www.linkedin.com/in/chouaib-youssouf-togola-63687022a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:chouaibtogola@gmail.com"><img src="https://img.shields.io/badge/Email-Reach%20Out-00F5FF?style=for-the-badge&logo=gmail&logoColor=black"/></a>
 </p>
 
 ---
